@@ -62,5 +62,6 @@ The **QUIT** button attempts to close the tab. Browsers may block scripts from c
 
 ## AI chat history pdf
 [Click here to view the PDF](AI-prompts-links.pdf)
+dhruv commited to this bs
 
 
